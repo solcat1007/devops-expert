@@ -1,0 +1,12 @@
+{
+  "name": "DevOps 故障排查专家系统",
+  "short_name": "DevOps 排障专家",
+  "description": "研发效能助手 · 根因分析 / 处置步骤 / 回滚与修复",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b1206",
+  "theme_color": "#fb923c",
+  "lang": "zh-CN",
+  "icons": []
+}
